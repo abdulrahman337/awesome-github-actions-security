@@ -22,7 +22,7 @@ Thanks for helping make this list better. Please keep it focused on **securing a
 2. Add your item to the **most fitting section**, in this format:
 
    ```markdown
-   - [Name](https://link) - Short description that starts with a capital letter and ends with a period.
+   - [Name](https://example.com) - Short description that starts with a capital letter and ends with a period.
    ```
 
 3. Keep the description factual: what it does, not how great it is. Do not start it with the item's name.
