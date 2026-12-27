@@ -2,6 +2,7 @@
 
 > A curated list of tools, research, incident write-ups and official guidance for securing and reviewing GitHub Actions workflows.
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI, GitHub Action, and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.
 CI/CD pipelines run untrusted code, hold powerful credentials and publish software that thousands of projects depend on, which makes them a favorite target. The March 2025 compromise of a popular action exposed secrets from more than 23,000 repositories. This list collects what defenders, maintainers and bug bounty researchers need: scanners, pinning tools, hardening controls, attack research and the incidents that explain why they matter.
 
 Beyond links, this repository ships practical guides:
